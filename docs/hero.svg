@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">Architecture Diagram Studio</title>
+  <desc id="desc">A route-before-render workflow from source to editable architecture diagram.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#102449"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7c8cff"/><stop offset="1" stop-color="#34d5b0"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="24"/></filter>
+  </defs>
+  <rect width="1200" height="500" rx="30" fill="url(#bg)"/>
+  <circle cx="1060" cy="60" r="210" fill="#5268ff" opacity=".16" filter="url(#glow)"/>
+  <circle cx="80" cy="470" r="170" fill="#18c7a0" opacity=".11" filter="url(#glow)"/>
+  <g font-family="Inter,Arial,sans-serif">
+    <text x="72" y="100" fill="#93a4c4" font-size="17" font-weight="700" letter-spacing="3">CODEX SKILL</text>
+    <text x="72" y="162" fill="#fff" font-size="49" font-weight="800" letter-spacing="-2">Architecture Diagram Studio</text>
+    <text x="72" y="205" fill="#b9c6dd" font-size="21">Classify → Route → Structure → Render → Verify</text>
+    <rect x="72" y="239" width="470" height="5" rx="3" fill="url(#accent)"/>
+    <g transform="translate(72 290)">
+      <g><rect width="188" height="102" rx="18" fill="#162a4b" stroke="#385379"/><text x="20" y="35" fill="#91a7ca" font-size="13" font-weight="700">01 · SOURCE</text><text x="20" y="67" fill="#fff" font-size="18" font-weight="700">Text or screenshot</text></g>
+      <path d="M203 51h41" stroke="#788caf" stroke-width="2"/><path d="m239 45 8 6-8 6" fill="none" stroke="#788caf" stroke-width="2"/>
+      <g transform="translate(259)"><rect width="188" height="102" rx="18" fill="#202e59" stroke="#6676d9"/><text x="20" y="35" fill="#aab4ff" font-size="13" font-weight="700">02 · ROUTE</text><text x="20" y="67" fill="#fff" font-size="18" font-weight="700">Choose the medium</text></g>
+      <path d="M462 51h41" stroke="#788caf" stroke-width="2"/><path d="m498 45 8 6-8 6" fill="none" stroke="#788caf" stroke-width="2"/>
+      <g transform="translate(518)"><rect width="188" height="102" rx="18" fill="#173b46" stroke="#2b8b80"/><text x="20" y="35" fill="#7be2cc" font-size="13" font-weight="700">03 · VERIFY</text><text x="20" y="67" fill="#fff" font-size="18" font-weight="700">Render and inspect</text></g>
+    </g>
+    <g transform="translate(840 145)">
+      <rect width="280" height="242" rx="24" fill="#f5f7fb" opacity=".97"/>
+      <rect x="22" y="22" width="236" height="48" rx="13" fill="#596bff"/><text x="40" y="53" fill="#fff" font-size="16" font-weight="700">Experience layer</text>
+      <rect x="22" y="86" width="236" height="58" rx="13" fill="#e8ecff" stroke="#b7c0ff"/>
+      <rect x="35" y="101" width="94" height="28" rx="8" fill="#fff"/><rect x="141" y="101" width="102" height="28" rx="8" fill="#fff"/>
+      <rect x="22" y="160" width="236" height="58" rx="13" fill="#e2f8f1" stroke="#8dd9c7"/>
+      <rect x="35" y="175" width="64" height="28" rx="8" fill="#fff"/><rect x="111" y="175" width="68" height="28" rx="8" fill="#fff"/><rect x="191" y="175" width="52" height="28" rx="8" fill="#fff"/>
+    </g>
+    <text x="72" y="452" fill="#8ea0bf" font-size="16">Exact text · Editable source · Review-safe delivery</text>
+  </g>
+</svg>

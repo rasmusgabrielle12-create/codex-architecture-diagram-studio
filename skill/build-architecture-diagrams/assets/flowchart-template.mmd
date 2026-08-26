@@ -1,0 +1,12 @@
+flowchart LR
+    %% Replace IDs and labels using the exact node inventory.
+    START([Input]) --> GATE{Decision?}
+    GATE -->|Yes| PATH_A[Path A]
+    GATE -->|No| PATH_B[Path B]
+    PATH_A --> OUTPUT([Output])
+    PATH_B --> OUTPUT
+
+    classDef startEnd fill:#172554,color:#ffffff,stroke:#172554,stroke-width:1px;
+    classDef decision fill:#fef3c7,color:#78350f,stroke:#f59e0b,stroke-width:1px;
+    class START,OUTPUT startEnd;
+    class GATE decision;

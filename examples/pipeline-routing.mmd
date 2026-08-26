@@ -1,0 +1,15 @@
+flowchart LR
+    INPUT([Diagram request]) --> AUDIENCE{External or review-facing?}
+    AUDIENCE -->|Yes| STRUCTURED[Use a structured pipeline]
+    AUDIENCE -->|No| TEXT{Must labels be exact?}
+    TEXT -->|Yes| STRUCTURED
+    TEXT -->|No| LOGIC{Branching logic?}
+    LOGIC -->|Yes| GRAPH[Mermaid or draw.io]
+    LOGIC -->|No| SKETCH[Image-generation concept sketch]
+    STRUCTURED --> DENSITY{Dense composition or brand layout?}
+    DENSITY -->|Yes| HTML[HTML / CSS / SVG]
+    DENSITY -->|No| GRAPH
+    HTML --> QA([Render and verify])
+    GRAPH --> QA
+    SKETCH --> REBUILD[Rebuild structurally if promoted]
+    REBUILD --> QA

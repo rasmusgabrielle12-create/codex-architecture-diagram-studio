@@ -1,0 +1,4 @@
+interface:
+  display_name: "Architecture Diagram Studio"
+  short_description: "为汇报、评审与客户材料选择正确管线并产出可编辑架构图"
+  default_prompt: "Use $build-architecture-diagrams to turn my system description or reference image into a precise, editable architecture diagram."
